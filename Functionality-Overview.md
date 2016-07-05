@@ -18,5 +18,7 @@
   * Possibility to join the group
   * Publish post on wall of group
 7. Notification
+  * Notification about a new post
+  * Notification about a new message
 8. Search
 9. Settings
