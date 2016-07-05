@@ -1,6 +1,7 @@
 1. Authorization  
   * registration
 2. Post
+  * Create post
 3. Profile 
 5. Chat
 6. Notification
