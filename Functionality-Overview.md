@@ -14,6 +14,7 @@
 5. Chat
   * Chat between two users (sending simple text messages)
 6. Group
+  * Creating a group with the same interests
 7. Notification
 8. Search
 9. Settings
