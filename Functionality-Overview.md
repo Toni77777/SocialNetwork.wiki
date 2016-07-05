@@ -24,3 +24,5 @@
   * Find users to add as friend
   * Find group
 9. Settings
+  * Information about application
+  * Configuring notifications
