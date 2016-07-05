@@ -1,2 +1,2 @@
 ## Welcome to the SocialNetwork wiki!
-[[Обзор проекта|Project-Overview]] 
+[[Project task|Project-Overview]] 
