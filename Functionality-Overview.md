@@ -29,3 +29,6 @@
     * Build number
     * Date build
   * Configuring notifications
+    * On/Off Notification
+    * On/Off sound
+    * On/Off vibration
