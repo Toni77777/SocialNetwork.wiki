@@ -12,7 +12,7 @@
   * Search friends 
   * View list friends
 5. Chat
-  * Chat between two users
+  * Chat between two users (sending simple text messages)
 6. Notification
 7. Search
 8. Settings
