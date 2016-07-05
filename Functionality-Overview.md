@@ -13,6 +13,7 @@
   * View list friends
 5. Chat
   * Chat between two users (sending simple text messages)
-6. Notification
-7. Search
-8. Settings
+6. Group
+7. Notification
+8. Search
+9. Settings
