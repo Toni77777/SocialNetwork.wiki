@@ -1,2 +1,2 @@
 1. Authorization
-* registration
+ *registration
