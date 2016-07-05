@@ -1,4 +1,5 @@
 1. Authorization  
+*registration
 2. Post
 3. Profile 
 5. Chat
