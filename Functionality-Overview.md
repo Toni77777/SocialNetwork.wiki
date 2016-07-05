@@ -1,4 +1,5 @@
-1. Authorization  
+1. Login  
+  * Authorization 
   * Registration
 2. Post
   * Create post
