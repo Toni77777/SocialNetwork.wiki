@@ -1,5 +1,5 @@
 1. Authorization  
-  * registration
+  * Registration
 2. Post
   * Create post
   * Browsing list posts
