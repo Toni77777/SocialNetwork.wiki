@@ -2,6 +2,7 @@
   * registration
 2. Post
   * Create post
+  * Browsing list posts
 3. Profile 
 5. Chat
 6. Notification
