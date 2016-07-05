@@ -1,2 +1,2 @@
-##  SocialNetwork wiki
+##  SocialNetwork 
 [[Functionality|Functionality-Overview]] 
