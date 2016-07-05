@@ -7,6 +7,7 @@
 3. Profile 
   * View user profile
   * Edit profile information
+4. Friends
 5. Chat
 6. Notification
 7. Search
