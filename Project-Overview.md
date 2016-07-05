@@ -1,1 +1,0 @@
- [[my internal link|https://www.yandex.by]]
