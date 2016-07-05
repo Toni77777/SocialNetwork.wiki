@@ -8,7 +8,7 @@
   * View user profile
   * Edit profile information
 4. Friends
-  * Add / Remove User from friends
+  * Add / remove User from friends
 5. Chat
 6. Notification
 7. Search
