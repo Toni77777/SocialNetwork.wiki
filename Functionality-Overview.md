@@ -12,19 +12,17 @@
   * Add / remove User from friends
   * Search friends 
   * View list friends
-5. Chat
-  * Chat between two users (sending simple text messages)
-6. Group
+5. Group
   * Creating a group with the same interests
   * Possibility to join the group
   * Publish post on wall of group
-7. Notification
+6. Notification
   * Notification about a new post
   * Notification about a new message
-8. Search
+7. Search
   * Find users to add as friend
   * Find group
-9. Settings
+8. Settings
   * Information about application
     * Version
     * Build number
