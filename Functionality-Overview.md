@@ -10,6 +10,7 @@
 4. Friends
   * Add / remove User from friends
   * Search friends 
+  * View list friends
 5. Chat
 6. Notification
 7. Search
