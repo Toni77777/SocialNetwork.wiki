@@ -26,4 +26,6 @@
 9. Settings
   * Information about application
     * Version
+    * Build number
+    * Date build
   * Configuring notifications
