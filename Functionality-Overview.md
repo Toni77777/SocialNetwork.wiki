@@ -16,6 +16,7 @@
 6. Group
   * Creating a group with the same interests
   * Possibility to join the group
+  * Publish post on wall of group
 7. Notification
 8. Search
 9. Settings
