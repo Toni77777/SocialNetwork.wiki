@@ -25,4 +25,5 @@
   * Find group
 9. Settings
   * Information about application
+    * Version
   * Configuring notifications
