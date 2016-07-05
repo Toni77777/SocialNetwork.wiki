@@ -5,6 +5,7 @@
   * Browsing list posts
   * Notification about new post
 3. Profile 
+  * View user profile
 5. Chat
 6. Notification
 7. Search
