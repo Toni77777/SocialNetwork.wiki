@@ -21,4 +21,5 @@
   * Notification about a new post
   * Notification about a new message
 8. Search
+  * Find users to add as friend
 9. Settings
