@@ -18,7 +18,6 @@
   * Publish post on wall of group
 6. Notification
   * Notification about a new post
-  * Notification about a new message
 7. Search
   * Find users to add as friend
   * Find group
