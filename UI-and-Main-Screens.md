@@ -51,3 +51,8 @@
 Принимать/отклонять заявки в друзья
 
 ![requestfriens](https://s32.postimg.org/gs5usunhx/requestfriens.png)
+
+### Поиск друзей
+Поиск людей и отправка им заявки на добавление в друзья
+
+![serchfriends](https://s31.postimg.org/jqrmorhiz/searchfriends.png)
