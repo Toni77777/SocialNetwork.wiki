@@ -9,4 +9,6 @@
 
 [[UI and Main Screens|UI and Main Screens]]
 
+[[Time/feature management|Time/feature management]]
+
 [[Rest API|REST]]  
