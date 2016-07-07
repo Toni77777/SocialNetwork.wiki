@@ -9,7 +9,7 @@ login - логин пользователя
 pass - пароль пользователя
 
 Response Example:
-` {
-  "token": "qwertyuiop",
-  "code": 200
-   }`
+` {   
+"token": "qwertyuiop",   
+"code": 200   
+}`
