@@ -8,4 +8,4 @@
 
 * Экран регистрации 
 
-Заполнить обязательные поля (Имя, фамилия, возраст, логин, пароль, пол). Будет реализован [https://material.google.com/components/steppers.html](Steppers)
+Заполнить обязательные поля (Имя, фамилия, возраст, логин, пароль, пол). Будет реализован [Steppers](https://material.google.com/components/steppers.html)
