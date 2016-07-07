@@ -15,4 +15,4 @@
 ### NavigationDrawer 
 Служит для удобной навигации между экранами. Возможен перехода к основным экранам.
 
-![NavigationDrawer](https://github.com/Toni77777/SocialNetwork/wiki/UI-and-Main-Screens)
+![Navigation](https://s31.postimg.org/ruiqwk223/Navigation_Drawer.png)
