@@ -10,4 +10,4 @@
 
 Заполнить обязательные поля (Имя, фамилия, возраст, логин, пароль, пол). Будет реализован [Steppers](https://material.google.com/components/steppers.html)
 
-![Регистрация](https://monosnap.com/file/GGplGvmX8oq4DQYvkUVGvmZWkxX8LM)
+![Регистрация](https://s31.postimg.org/cewadc9cb/So_N_2016_07_07_10_57_11_2.png)
