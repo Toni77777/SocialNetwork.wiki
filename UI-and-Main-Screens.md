@@ -9,3 +9,5 @@
 * Экран регистрации 
 
 Заполнить обязательные поля (Имя, фамилия, возраст, логин, пароль, пол). Будет реализован [Steppers](https://material.google.com/components/steppers.html)
+
+![Регистрация](https://monosnap.com/file/GGplGvmX8oq4DQYvkUVGvmZWkxX8LM)
