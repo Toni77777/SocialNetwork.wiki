@@ -46,3 +46,8 @@
 Отображение списка друзей
 
 ![ friendliest](https://s31.postimg.org/vbkcgjhq3/friends.png)
+
+### Request friends
+Принимать/отклонять заявки в друзья
+
+![requestfriens](https://s32.postimg.org/gs5usunhx/requestfriens.png)
