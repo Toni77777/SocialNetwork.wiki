@@ -3,3 +3,5 @@
 [Retrofit2](http://square.github.io/retrofit/) - HTTP request
 
 [RealM](https://realm.io) - NoSQL database
+
+[Glide](https://github.com/bumptech/glide) - image loading framework for Android, memory and disk caching
