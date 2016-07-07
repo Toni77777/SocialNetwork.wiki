@@ -37,3 +37,7 @@
 
 ![Messages](https://s32.postimg.org/6daph3o11/messages.png)
 
+### Chat
+Отправка простых текстовых сообщений между двумя пользователями 
+
+![chat](https://s31.postimg.org/3p4pt1ka3/chat.png)
