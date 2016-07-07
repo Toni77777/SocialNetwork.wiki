@@ -56,3 +56,8 @@
 Поиск людей и отправка им заявки на добавление в друзья
 
 ![serchfriends](https://s31.postimg.org/jqrmorhiz/searchfriends.png)
+
+### Настройки
+Вк/Выкл notification, звук, вибрацию.
+
+![settings](https://s32.postimg.org/8c38b1wxh/settings.png)
