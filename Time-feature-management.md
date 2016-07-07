@@ -1,10 +1,7 @@
 {|
-|Orange
-|Apple
+|  Orange    ||   Apple   ||   more
 |-
-|Bread
-|Pie
+|   Bread    ||   Pie     ||   more
 |-
-|Butter
-|Ice cream 
+|   Butter   || Ice cream ||  and more
 |}
