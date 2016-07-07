@@ -1,3 +1,3 @@
 1. Экран авторизации
 
-![https://yadi.sk/i/5L9jKR2ct5FEo](Login Screen)
+![https://postimg.org/image/ynlv0xhbl/](Login Screen)
