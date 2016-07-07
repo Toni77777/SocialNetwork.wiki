@@ -21,4 +21,10 @@
 | Просмотр группы                 | UI, get                            | xml разметку, get info from server                                                                                                                  | 10ч   |
 | Поиск групп                     | UI, get                            | xml, пагинация, get result                                                                                                                          | 8ч    |
 | Настройки                       | UI                                 | xml , settings                                                                                                                                      | 3ч    |
-| Notification                    | Notification                       | Уведомления, о новых постах (+ возможно сообщениях)      
+| Notification                    | Notification                       | Уведомления, о новых постах (+ возможно сообщениях)                                                                                                 | ???   |
+| Permission                      | Dangerous Permission               | UI for permission, check permissions                                                                                                                | 8ч    |
+| Permission to MVP               | Architecture                       | Улучшение архитектуры                                                                                                                               | ++    |
+|                                 |                                    |                                                                                                                                                     |       |
+| Google Play Services            | Location                           | FusedLocationProvider, check google play service                                                                                                    |       |
+| Google smarh lock               |                                    |                                                                                                                                                     |       |
+| Google open oauth               |                                    |                   
