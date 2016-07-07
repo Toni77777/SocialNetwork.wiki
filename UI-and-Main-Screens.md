@@ -45,7 +45,7 @@
 ### Список друзей
 Отображение списка друзей
 
-![ friendliest](https://s31.postimg.org/vbkcgjhq3/friends.png)
+![ friendliest](https://s31.postimg.org/wa9w9ujyz/localfriends.png)
 
 ### Request friends
 Принимать/отклонять заявки в друзья
