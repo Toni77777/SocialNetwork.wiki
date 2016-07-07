@@ -1,4 +1,4 @@
-BASE_URL = " "; //base
+BASE_URL = " "; //base 
 
 Авторизация
 base/accesstoken?login=anton&pass=12345678
