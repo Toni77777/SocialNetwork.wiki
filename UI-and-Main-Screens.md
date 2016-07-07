@@ -41,3 +41,8 @@
 Отправка простых текстовых сообщений между двумя пользователями 
 
 ![chat](https://s31.postimg.org/3p4pt1ka3/chat.png)
+
+### Список друзей
+Отображение списка друзей
+
+![ friendliest](https://s31.postimg.org/vbkcgjhq3/friends.png)
