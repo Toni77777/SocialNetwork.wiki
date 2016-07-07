@@ -5,9 +5,7 @@ BASE_URL = " "; //base
 base/accesstoken?login=anton&pass=12345678
 
 где параметры:
-
 login - логин пользователя
-
 pass - пароль пользователя
 
 Response Example:
