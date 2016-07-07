@@ -10,7 +10,6 @@ pass - пароль пользователя
 
 Response Example:
 ` {   
-  
 "token": "qwertyuiop",   
 "code": 200   
 }`
