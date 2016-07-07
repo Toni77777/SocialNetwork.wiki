@@ -6,7 +6,7 @@
 
 ![Login](https://s32.postimg.org/7prxz6wol/Screenshot_20160707_011903.png)
 
-* Экран регистрации 
+### Экран регистрации 
 
 Заполнить обязательные поля (Имя, фамилия, возраст, логин, пароль, пол). Будет реализован [Steppers](https://material.google.com/components/steppers.html)
 
