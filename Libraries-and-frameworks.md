@@ -7,3 +7,7 @@
 [RealM](https://realm.io) - NoSQL database
 
 [Glide](https://github.com/bumptech/glide) - image loading framework for Android, memory and disk caching
+
+[Glide](https://github.com/bumptech/glide) - image loading framework for Android, memory and disk caching
+
+[Retrolambda](https://github.com/orfjackal/retrolambda) - backport java 8 lambda expression
