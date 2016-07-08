@@ -11,3 +11,5 @@
 [Glide](https://github.com/bumptech/glide) - image loading framework for Android, memory and disk caching
 
 [Retrolambda](https://github.com/orfjackal/retrolambda) - backport java 8 lambda expression
+
+[Dagger 2](https://github.com/orfjackal/retrolambda) - Dependency Injection.Dagger 2 relies purely on using Java annotation processors and compile-time checks to analyze and verify dependencies.  Dagger 2 provides a simply way to obtain references to shared instances. 
