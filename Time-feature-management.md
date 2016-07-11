@@ -14,7 +14,7 @@
 | Просмотр группы          | UI, get               | xml разметку, get info from server                                                              | 10ч   |
 | Поиск групп              | UI, get               | xml, пагинация, get result search                                                               | 8ч    |
 | Настройки                | UI                    | xml , settings                                                                                  | 3ч    |
-| Notification             | Notification          | Уведомления, о новых постах (+ возможно сообщениях)                                             | ???   |
+| Notification             | Notification          | Уведомления, о новых постах (+ возможно сообщениях)                                             | 20+   |
 | Permission               | Dangerous Permission  | UI for permission, check permissions                                                            | 10ч   |
 |                          |                       |                                                                                                 |       |
 | Google Play Services     | Location              | Определение местоположения                                                                      |       |
