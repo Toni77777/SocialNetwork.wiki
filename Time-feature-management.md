@@ -17,6 +17,6 @@
 | Notification             | Notification          | Уведомления, о новых постах (+ возможно сообщениях)                                             | 20+   |
 | Permission               | Dangerous Permission  | UI for permission, check permissions                                                            | 10ч   |
 |                          |                       |                                                                                                 |       |
-| Google Play Services     | Location              | Определение местоположения                                                                      |       |
+| Google Play Services     | Location              | Определение местоположения                                                                      | 10ч   |
 | Google smarh lock        |                       |                                                                                                 |       |
 | Google open oauth        |                       |                                                                                                 |       |
