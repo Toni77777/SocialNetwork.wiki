@@ -3,7 +3,7 @@
 | Экран авторизации        |       Сделать UI      | Сделать xml разметку, request authorization                                                     |  16ч  |
 | Экран/экраны регистрации |  Сделать UI, Network  | Создание "View" + xml разметку, переходы (добавление времени на реализацию stepers)             | 20ч+  |
 | REST API                 | Описать REST          | Описать методы в документации, авторизации, регистрации. Реализовать методы на фэйковом серваке | 10ч   |
-| Экран Forgot Password    | Сделать UI, Network   | xml разметку экрана для восстановления пароля, реализовать MVP + networking                     | 8ч    |
+| Экран Forgot Password    | Сделать UI, Network   | xml разметку экрана для восстановления пароля,  request forgot pass to server                   | 8ч    |
 | NavDrawer                | NavigationDrawer      | Сделать xml UI с переходами на основные экраны                                                  | 10ч   |
 | Wall                     | Wall Screen           | Сделать xml Wall Screen. (Пагинация, CarView, RecyclerView,Collapsing)                          | 20ч   |
 | Экран new post           | UI, pick photo, audio | xml, pick image, post upload to server                                                          | 8ч    |
