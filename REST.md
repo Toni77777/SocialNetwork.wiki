@@ -46,3 +46,6 @@ Response Example: ` [{
       }
    }
 ]`
+
+##  Получение списка друзей   
+#### /friends?id=1234567&offset=14&count=20&token=Adqdadadadadad
