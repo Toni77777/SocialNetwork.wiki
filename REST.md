@@ -26,4 +26,22 @@ Response Example:
 Получение постов стены пользователя  
 #### /wall/posts?id=1234567&offset=14&count=20&token=Adqdadadadadad
  
-offer - сдвиг, count - количество постов, id - id пользователя
+offer - сдвиг, count - количество постов, id - id пользователя  
+'[
+   {
+      "userID":1234567,
+      "fromUserID":8912311,
+      "time":"Jul 14, 2016 3:10:49 PM",
+      "text":"Message from post",
+      "photoUrl":"http://gordonua.com/img/article/1138/10_tn.jpg",
+      "audioUrl":"http://audio_url",
+      "videoUrl":"http://video_url",
+      "like":{
+         "users":[
+            12313,
+            12311233,
+            13466433
+         ]
+      }
+   }
+]'
