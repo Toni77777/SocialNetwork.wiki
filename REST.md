@@ -27,8 +27,8 @@ Response Example:
 #### /wall/posts?id=1234567&offset=14&count=20&token=Adqdadadadadad
  
 offer - сдвиг, count - количество постов, id - id пользователя  
-Response Example: ` [
-   {
+Response Example: ` [{  
+
       "userID":1234567,
       "fromUserID":8912311,
       "time":"Jul 14, 2016 3:10:49 PM",
