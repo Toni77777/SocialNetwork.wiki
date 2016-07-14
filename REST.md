@@ -23,4 +23,6 @@ Response Example:
 8. Поиск друзей 
 9. Поиск групп  
 
-Получение постов стены пользователя 
+Получение постов стены пользователя  
+base_url/wall/posts?id=1234567&offset=14&count=20&token=Adqdadadadadad  
+offer - сдвиг, count - количество постов, id - id пользователя
