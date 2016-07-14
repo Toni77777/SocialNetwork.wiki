@@ -27,7 +27,7 @@ Response Example:
 #### /wall/posts?id=1234567&offset=14&count=20&token=Adqdadadadadad
  
 offer - сдвиг, count - количество постов, id - id пользователя  
-'[
+` [
    {
       "userID":1234567,
       "fromUserID":8912311,
@@ -44,4 +44,4 @@ offer - сдвиг, count - количество постов, id - id поль�
          ]
       }
    }
-]'
+]`
