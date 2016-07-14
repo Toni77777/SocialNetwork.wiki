@@ -28,7 +28,6 @@ Response Example:
  
 offer - сдвиг, count - количество постов, id - id пользователя  
 Response Example: ` [{  
-
       "userID":1234567,
       "fromUserID":8912311,
       "time":"Jul 14, 2016 3:10:49 PM",
